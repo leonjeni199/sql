@@ -1,0 +1,36 @@
+# Dependencies
+# node_modules/ is a common directory for Node.js projects
+node_modules/
+# Dependencies for Python
+.venv/
+# Dependencies for Java/Maven
+/target/
+
+# Environment variables
+# Used for storing sensitive information like API keys, should not be committed
+.env
+.env.local
+
+# Build artifacts and temporary files
+/build/
+/dist/
+*.log
+*.tmp
+*.backup
+*.exe
+*.dll
+*.so
+
+# IDE and OS specific files
+# VS Code
+.vscode/
+# JetBrains IDEs (IntelliJ, PyCharm, etc.)
+.idea/
+# macOS files
+.DS_Store
+# Windows files
+Thumbs.db
+
+# Example of an exception: all log files are ignored, but an important one is tracked
+logs/*.log
+!logs/important.log
